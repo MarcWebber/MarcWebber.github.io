@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>2025-Fall-高级软件设计试题 | 太子文摘</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="2025-Fall-高级软件设计试题试卷提供者：大魏太子 授课老师：潘敏学&amp;陆一飞  太子注：题目量比较大，有勇士可以尝试多拿一张草稿纸然后记题目。由于当时差点就没写完，导致后面的题目记录得很仓促，仅参考。  简答题1、使用Java或C++给出一个线程安全的单例实现。 2、画出装饰器模式和组合模式的类图，并分析他们的区别。 3、迭代器模式的2个主要方法是什么？分别有什么意义？ 4、状态模式">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2025-Fall-高级软件设计试题">
+<meta property="og:url" content="http://example.com/2026/03/16/2025-Fall-%E9%AB%98%E7%BA%A7%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E5%9B%9E%E5%BF%86%E7%89%88/index.html">
+<meta property="og:site_name" content="太子文摘">
+<meta property="og:description" content="2025-Fall-高级软件设计试题试卷提供者：大魏太子 授课老师：潘敏学&amp;陆一飞  太子注：题目量比较大，有勇士可以尝试多拿一张草稿纸然后记题目。由于当时差点就没写完，导致后面的题目记录得很仓促，仅参考。  简答题1、使用Java或C++给出一个线程安全的单例实现。 2、画出装饰器模式和组合模式的类图，并分析他们的区别。 3、迭代器模式的2个主要方法是什么？分别有什么意义？ 4、状态模式">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-03-16T02:05:00.000Z">
+<meta property="article:modified_time" content="2026-03-16T07:10:01.891Z">
+<meta property="article:author" content="Webrainer">
+<meta property="article:tag" content="南京大学">
+<meta property="article:tag" content="研一">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="太子文摘" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.0.0"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">太子文摘</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/" id="subtitle">大魏太子的生活日记</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-2025-Fall-高级软件设计-期末试卷-回忆版" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/03/16/2025-Fall-%E9%AB%98%E7%BA%A7%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E5%9B%9E%E5%BF%86%E7%89%88/" class="article-date">
+  <time class="dt-published" datetime="2026-03-16T02:05:00.000Z" itemprop="datePublished">2026-03-16</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E5%BE%80%E5%B9%B4%E5%8D%B7/">往年卷</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      2025-Fall-高级软件设计试题
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h1 id="2025-Fall-高级软件设计试题"><a href="#2025-Fall-高级软件设计试题" class="headerlink" title="2025-Fall-高级软件设计试题"></a>2025-Fall-高级软件设计试题</h1><p>试卷提供者：大魏太子</p>
+<p>授课老师：潘敏学&amp;陆一飞</p>
+<blockquote>
+<p>太子注：题目量比较大，有勇士可以尝试多拿一张草稿纸然后记题目。由于当时差点就没写完，导致后面的题目记录得很仓促，仅参考。</p>
+</blockquote>
+<h2 id="简答题"><a href="#简答题" class="headerlink" title="简答题"></a>简答题</h2><p>1、使用Java或C++给出一个线程安全的单例实现。</p>
+<p>2、画出装饰器模式和组合模式的类图，并分析他们的区别。</p>
+<p>3、迭代器模式的2个主要方法是什么？分别有什么意义？</p>
+<p>4、状态模式如何支持动态的改变？他比枚举灵活在哪？</p>
+<p>5、工厂方法模式的主要角色有哪些？它们是如何协作的？</p>
+<p>6、有一个支持5级undo和redo的命令模式系统，请给出其中组件的数据结构并解释内部逻辑。</p>
+<p>7、解释为何迭代器模式可以提升灵活性，然后给出一个迭代器模式的使用场景：在该场景下，外部不需要替换接口就可以实现不同类型元素的遍历。</p>
+<p>8、组合模式遵循了哪些设计原则？违背了哪些设计原则？</p>
+<p>9、观察者模式又分为推和拉两种模式，分别解释其原理并分析其优劣势。</p>
+<p>10、哪些原则遵循了里氏替换原则，举例并简单说明。</p>
+<p>11、大适配器和小适配器分别有什么优势？存在怎样的应用？</p>
+<p>12、组合模式分为Safe组合和Transparent组合两种。它们有什么区别？分别有什么优劣势？</p>
+<h2 id="综合题目"><a href="#综合题目" class="headerlink" title="综合题目"></a>综合题目</h2><p>1、现在要开发一个健身应用，有以下五个需求</p>
+<ul>
+<li>使用多种健身策略，包括了AI-Based， B策略，C策略。<strong>（忘记具体是什么了）</strong></li>
+<li>在健身过程中，存在多种训练状态，包括了热身，休息，力量训练（忘记具体是什么了）</li>
+<li>有多个数据监控与展示模块，分别负责心率、步数、卡路里监控。</li>
+<li><strong>某种UI设计？（忘记了，等待补充）</strong></li>
+<li>可能对接多个外部增强模块：比如心率检测器，卡路里监控等。</li>
+</ul>
+<p>请问开发的过程中，需要用到哪些设计模式？画出整个应用的类图，并标出在哪里使用了对应的设计模式。</p>
+<p>2、现在要开发一个智能家居应用，有以下五个需求</p>
+<ul>
+<li>需要开发一个UI树，包括了门控UI组、灯控UI组等组件。每个组件又需要多个UI控件。</li>
+<li>由于整个系统的实现过于复杂，开发者将他分为了多个子系统，并提供一个整合了这些子系统的接口。</li>
+<li>需要实现设备的控制指令，支持undo和redo。</li>
+<li>部分功能应当支持远程代理和GATEWAY控制。</li>
+<li>可能需要适配来自多家的智能家居，不同厂家的接口可能不一致。</li>
+</ul>
+<p>请问开发的过程中，需要用到哪些设计模式？画出整个应用的类图，并标出在哪里使用了对应的设计模式。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="http://example.com/2026/03/16/2025-Fall-%E9%AB%98%E7%BA%A7%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E5%9B%9E%E5%BF%86%E7%89%88/" data-id="cuidJLGsB6JArWjfV5q-Uvfwg" data-title="2025-Fall-高级软件设计试题" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6/" rel="tag">南京大学</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E7%A0%94%E4%B8%80/" rel="tag">研一</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2026/03/16/2025-Fall-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E6%9D%83%E5%A8%81%E7%89%88/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          2025-Fall-软件工程管理考试卷
+        
+      </div>
+    </a>
+  
+  
+    <a href="/2025/09/26/hello-world/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">Hello World</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">分类</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E5%BE%80%E5%B9%B4%E5%8D%B7/">往年卷</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6/" rel="tag">南京大学</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E7%A0%94%E4%B8%80/" rel="tag">研一</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6/" style="font-size: 10px;">南京大学</a> <a href="/tags/%E7%A0%94%E4%B8%80/" style="font-size: 10px;">研一</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/03/">三月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/09/">九月 2025</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/2026/03/16/2025-Fall-%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E6%9D%83%E5%A8%81%E7%89%88/">2025-Fall-数据仓库与知识发现试题</a>
+          </li>
+        
+          <li>
+            <a href="/2026/03/16/2025-Fall-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E6%9D%83%E5%A8%81%E7%89%88/">2025-Fall-软件工程管理考试卷</a>
+          </li>
+        
+          <li>
+            <a href="/2026/03/16/2025-Fall-%E9%AB%98%E7%BA%A7%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1-%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7-%E5%9B%9E%E5%BF%86%E7%89%88/">2025-Fall-高级软件设计试题</a>
+          </li>
+        
+          <li>
+            <a href="/2025/09/26/hello-world/">Hello World</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 Webrainer<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
